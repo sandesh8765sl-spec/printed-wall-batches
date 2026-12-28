@@ -1,0 +1,6 @@
+test,wall_length_m,stiffness_Pa,stiffness_curing_per_s,material_values,fails_by,paper_model_layers,measured_layers,where_in_paper
+"Free wall, 1 m",1.0,48564,8.954e-4,measured in separate tests,buckles,20,21 and 21,Table 8
+"Small square, 4 x 0.25 m",1.0,48564,8.954e-4,measured in separate tests,crushes,21,23 and 23,Table 5
+"Free wall, 1 m, another day",1.0,55000,7.0e-3,fitted to these three walls,buckles,26,23,Table 11
+"Free wall, 2.5 m, another day",2.5,55000,7.0e-3,fitted to these three walls,buckles,33,32,Table 11
+"Free wall, 5 m, another day",5.0,55000,7.0e-3,fitted to these three walls,buckles,43,46,Table 11

@@ -1,0 +1,10 @@
+__pycache__/
+.pytest_cache/
+*.odb
+*.dat
+*.msg
+*.prt
+*.sta
+*.com
+*.log
+*.inp

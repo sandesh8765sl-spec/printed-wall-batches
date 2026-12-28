@@ -1,0 +1,4 @@
+method,average_batch,weakest_batch,lost
+paper's formula (Eq. 9),19.35,16.97,2.38
+same equation solved directly,18.88,16.58,2.3
+Abaqus solid elements,18.63,16.29,2.34

@@ -1,0 +1,6 @@
+test,fails_by,material_values,paper_model_layers,this_code_layers,this_code_not_rounded,measured_layers,where_in_paper
+"Free wall, 1 m",buckles,measured in separate tests,20,20,19.35,21 and 21,Table 8
+"Small square, 4 x 0.25 m",crushes,measured in separate tests,21,21,20.81,23 and 23,Table 5
+"Free wall, 1 m, another day",buckles,fitted to these three walls,26,26,25.56,23,Table 11
+"Free wall, 2.5 m, another day",buckles,fitted to these three walls,33,33,32.67,32,Table 11
+"Free wall, 5 m, another day",buckles,fitted to these three walls,43,43,42.75,46,Table 11

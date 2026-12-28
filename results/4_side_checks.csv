@@ -1,0 +1,28 @@
+cube_age_days,weakest_batch,case,average_batch_layers,weakest_batch_layers,layers_lost,weakest_batch_falls_by,seconds_per_layer_to_reach_same_height
+7,M1-B06,main method,19.35,13.21,6.14,crushes,46.0
+7,M1-B06,correction 1: wall equation solved directly,18.88,13.21,5.67,crushes,49.1
+7,M1-B06,correction 2: cube noise taken out,19.35,15.05,4.3,crushes,32.7
+7,M1-B06,both corrections,18.88,15.05,3.83,crushes,35.5
+7,M1-B06,what if: the batch keeps its own density,19.35,13.65,5.7,crushes,42.4
+7,M1-B06,what if: it gains as much per second as the average batch,19.35,14.61,4.74,crushes,31.6
+7,M1-B06,what if: it also cures more slowly,19.35,12.4,6.95,crushes,66.9
+7,M1-B06,what if: it is less stiff but just as strong,19.35,16.97,2.38,buckles,46.0
+7,M1-B06,both corrections and the three gentle what-ifs,18.88,17.6,1.28,buckles,24.8
+21,M3-B01,main method,19.35,13.49,5.85,crushes,43.6
+21,M3-B01,correction 1: wall equation solved directly,18.88,13.49,5.39,crushes,46.7
+21,M3-B01,correction 2: cube noise taken out,19.35,14.4,4.95,crushes,36.9
+21,M3-B01,both corrections,18.88,14.4,4.48,crushes,39.9
+21,M3-B01,what if: the batch keeps its own density,19.35,13.77,5.58,crushes,41.4
+21,M3-B01,what if: it gains as much per second as the average batch,19.35,14.87,4.48,crushes,30.5
+21,M3-B01,what if: it also cures more slowly,19.35,12.68,6.67,crushes,62.3
+21,M3-B01,what if: it is less stiff but just as strong,19.35,17.08,2.26,buckles,43.6
+21,M3-B01,both corrections and the three gentle what-ifs,18.88,17.34,1.54,buckles,28.0
+56,M1-B02,main method,19.35,13.64,5.71,crushes,42.4
+56,M1-B02,correction 1: wall equation solved directly,18.88,13.64,5.24,crushes,45.5
+56,M1-B02,correction 2: cube noise taken out,19.35,14.57,4.78,crushes,35.7
+56,M1-B02,both corrections,18.88,14.57,4.31,crushes,38.6
+56,M1-B02,what if: the batch keeps its own density,19.35,15.02,4.32,crushes,32.8
+56,M1-B02,what if: it gains as much per second as the average batch,19.35,15.01,4.34,crushes,30.0
+56,M1-B02,what if: it also cures more slowly,19.35,12.83,6.52,crushes,60.0
+56,M1-B02,what if: it is less stiff but just as strong,19.35,17.14,2.21,buckles,42.4
+56,M1-B02,both corrections and the three gentle what-ifs,18.88,17.79,1.09,buckles,22.0

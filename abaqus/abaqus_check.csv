@@ -1,0 +1,11 @@
+batch,factor,layers,nodes,load_factor,layers_at_load_factor_1
+average,1.0,14,205,2.2027,
+average,1.0,15,219,1.8216,
+average,1.0,16,233,1.5236,
+average,1.0,17,247,1.2873,
+average,1.0,18,261,1.0976,
+average,1.0,19,275,0.9437,18.63
+weakest,0.6869,14,205,1.513,
+weakest,0.6869,15,219,1.2513,
+weakest,0.6869,16,233,1.0465,
+weakest,0.6869,17,247,0.8842,16.29
