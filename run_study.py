@@ -279,8 +279,8 @@ def figure_walls(factors):
     axes.set_ylim(0, 34.5)
     axes.set_yticks(range(0, 31, 5))
     axes.set_xlabel("Wall thickness (mm)")
-    axes.set_ylabel("Layers when the wall falls\n(lines are not rounded)")
-    axes.set_title("Whole layers at collapse, average batch → weakest batch")
+    axes.set_ylabel("Layers at collapse (lines not rounded)")
+    axes.set_title("Layers at collapse, average batch → weakest batch (rounded up)")
     return figure
 
 

@@ -98,6 +98,16 @@ def test_printing_slower_helps_a_weak_batch():
     assert min(wm.heights(0.055, seconds - 0.2, **weak)) < normal
 
 
+def test_recovery_time_is_set_by_buckling():
+    # At the slow speed crushing is far away, so the lower strength no longer matters
+    normal = min(wm.heights(0.055, 9.6))
+    weaker = wm.seconds_to_reach(normal, 0.055, stiffness=0.69, strength=0.69)
+    less_stiff = wm.seconds_to_reach(normal, 0.055, stiffness=0.69)
+    assert weaker == less_stiff
+    buckling, crushing = wm.heights(0.055, weaker, stiffness=0.69, strength=0.69)
+    assert crushing > 2 * buckling
+
+
 def test_all_cubes_are_there():
     assert len(CUBES) == 239
     assert len({cube["batch"] for cube in CUBES}) == 27

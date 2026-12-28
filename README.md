@@ -72,6 +72,8 @@ The 55 mm wall again, before rounding up to whole layers:
 
 This table uses the 7-day cubes. With the 21-day and 56-day cubes, both corrections give 4.48 and 4.31. If both corrections and the three gentle what-ifs (density, gain, strength) all hold together, only 1.09 to 1.54 layers are lost. So the size of the loss depends on these assumptions.
 
+The time per layer needed to win the height back is in [`4_side_checks.csv`](results/4_side_checks.csv). It is the same whether the batch is weaker or only less stiff. At that slow speed the concrete hardens enough not to crush, so buckling decides, and buckling depends only on stiffness.
+
 **The paper's buckling formula reads a little high here.** The paper calls it an accurate approximation of its wall equation. At this slow curing it is 2.5% too high. A hand check shows the gap: at 19.35 layers the oldest layer is 17% stiffer than fresh concrete, and even if every layer were that stiff, the wall would buckle at 19.09. Solving the equation directly gives 18.88. The authors' own computed curve for a crooked wall, which must approach the same limit, levels off at 2.07 in their units (their Fig. 13). My direct solution gives 2.07 as well, and the formula gives 2.12.
 
 The wall is also rebuilt in Abaqus as a 2D slice, with solid elements and a separate stiffness for every layer. This checks buckling only, because the weakest wall crushes before it gets that high:
@@ -103,7 +105,7 @@ The next step would be to print the same wall from several batches, test each fr
 ```bash
 pip install -r requirements.txt
 python run_study.py      # prints the results above, writes results/ and figures/
-pytest                   # 18 quick checks
+pytest                   # 19 quick checks
 ```
 
 | File | What it does |
